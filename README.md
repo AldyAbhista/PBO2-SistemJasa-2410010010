@@ -5,7 +5,7 @@ Aplikasi desktop berbasis Java Swing dan MySQL yang menerapkan konsep **Pemrogra
 ## Identitas Mahasiswa
 * **Nama Lengkap:** Muhammad Reynaldy Abhista Putra
 * **NPM:** 2410010010
-* **Kelas:** 3A Non Reguler Banjarmasin
+* **Kelas:** 5A Non Reguler Banjarmasin
 * **Program Studi:** Teknik Informatika
 * **Perguruan Tinggi:** Universitas Islam Kalimantan Muhammad Arsyad Al Banjari (UNISKA)
 * **Mata Kuliah:** Pemrograman Berorientasi Objek 2 (PBO 2)
